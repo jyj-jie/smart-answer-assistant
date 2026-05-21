@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+build/
+dist/
+*.spec.bak
+
+# Runtime data
+*.log
+logs/
+records/
+cache.db
+cache.json
+
+# Local config and secrets
+.env
+.config_key
+app_config.json
+app_config_encrypted.json

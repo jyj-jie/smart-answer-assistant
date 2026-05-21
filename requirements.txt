@@ -1,0 +1,14 @@
+# 答题助手系统依赖包
+# 核心依赖
+Pillow>=10.0.0  # 图像处理
+pytesseract>=0.3.10  # OCR引擎
+requests>=2.31.0  # HTTP请求
+python-dotenv>=1.0.1  # 环境变量管理
+keyboard>=0.13.5  # 全局热键
+
+# 优化模块依赖
+cryptography>=3.4.8  # 配置加密
+psutil>=5.8.0  # 系统监控
+
+# 开发和打包依赖（可选）
+# pyinstaller>=4.5.0  # 打包工具
